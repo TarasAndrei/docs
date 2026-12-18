@@ -134,11 +134,21 @@ public static class FrameRateInitializer
 
     ![Physics Debug Filtering](../assets/physics-debug-filtering.png)
 
+!!! note
+
+    Нажатие ++ctrl+right-button++ в любой части сцены отображает список объектов рядом с курсором. Чтобы выделить один из них в **Hierarchy** - кликните по объекту (++left-button++) или нажмите на три точки **(...)** в окне **Inspector**, и далее **Ping**.
+
+    Также можно открыть один или несколько объектов в режиме изоляции комбинацией ++shift+h++.
+
 Пошаговый анализ отрисовки кадра доступен в **Window** > **Analysis** > **Frame Debugger**:
 
 ???+ example "Проверка покадровой отрисовки для оптимизации UI"
 
     ![Frame Debugger Window](../assets/frame-debugger.png)
+
+!!! note
+
+    Для скрытия холстов отключайте компонент `Canvas`! Изменение `Alpha` у `Canvas Group` лишь скрывает холст, но не отключает рендер, а отключение всего GameObject заставляет отрисовать UI заново.
 
 ??? note "Пример запуска метода в `MonoBehaviour` по событию"
 
