@@ -8,8 +8,8 @@ icon: lucide/file-cog
 
 Если в проекте используется **Unity Input System** - добавьте **соответствующий платформе** и **версии Unity проекта** пакет в папку `..\Packages` из папки с установленным SDK:
 
-- Например, откройте `C:\Nintendo\Unity6000.3.17_LTS-NXAddon21.4.0-Unity6.3\UnityForNintendoSwitch\Packages`
-- Скопируйте папку `com.unity.inputsystem.switch@1.0.0`
+- Например, откройте `C:\Nintendo\Unity6000.3.27_LTS-NXAddon22.2.0-Unity6.3-SecurityUpdate\UnityForNintendoSwitch\Packages`
+- Скопируйте папку `com.unity.inputsystem.switch@1.0.2`
 - Откройте `C:\Work\Project_Name\Packages`
 - Вставьте папку и дождитесь рекомпилляции проекта
 - Проверьте чтобы в **Project Settings** > **Player** > **Other Settings** > **Controls** > **Supported Npad Styles** > были настройки **Full Key, Handheld, Joy Dual**

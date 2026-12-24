@@ -18,7 +18,7 @@ icon: lucide/bug
 Приложение **не должно** выполнять запись данных в память консоли чаще **32** раз в минуту. Перед отправкой финального билда проверьте этот пункт при помощи **FsAccessLogChecker**:
 
 - Нажмите ++win+r++ > введите `CMD` > ++enter++
-- Перетащите в окно командной строки **FsAccessLogChecker** версии Unity проекта: `C:\Nintendo\Unity6000.3.17_LTS-NXAddon21.4.0-Unity6.3\NintendoSDK\Tools\FsAccessLogChecker`
+- Перетащите в окно командной строки **FsAccessLogChecker** версии Unity проекта: `C:\Nintendo\Unity6000.3.27_LTS-NXAddon22.2.0-Unity6.3-SecurityUpdate\NintendoSDK\Tools\FsAccessLogChecker`
 - Поставьте пробел нажав клавишу ++space++
 - Перетащите в окно командной строки ваш файл **FsAccessLog.txt**
 - Нажмите ++enter++

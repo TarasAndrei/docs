@@ -18,7 +18,9 @@ icon: lucide/blocks
 - Введите команду по шаблону: **версия Unity проекта**\\**AuthoringTool** > **"Путь для билда"** > **"Путь к \_DLC_Project_Name.nmeta"**
 
 ``` CSharp title="Пример команды:"
-C:\Nintendo\Unity6000.3.17_LTS-NXAddon21.4.0-Unity6.3\NintendoSDK\Tools\CommandLineTools\AuthoringTool\AuthoringTool.exe creatensp -o "C:\Builds\_DLC_Project_Name.nsp" --save-adf --type AddOnContent --meta "C:\Work\Project_Name\_DLC_Project_Name.nmeta"
+C:\Nintendo\Unity6000.3.27_LTS-NXAddon22.2.0-Unity6.3-SecurityUpdate\NintendoSDK\Tools\CommandLineTools\AuthoringTool\AuthoringTool.exe 
+creatensp -o "C:\Builds\_DLC_Project_Name.nsp" 
+--save-adf --type AddOnContent --meta "C:\Work\Project_Name\_DLC_Project_Name.nmeta"
 ```
 
 !!! warning
